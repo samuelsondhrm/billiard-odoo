@@ -73,7 +73,7 @@ Prasyarat: Docker Desktop (sudah berjalan) dan Git.
 
    ![Halaman login](docs/readme/step4_login.png)
 
-   Hasil: Admin masuk ke **Point of Sale** dan melihat kasir **Kasir Admin**. Tekan *New Session* untuk membuka sesi kas dan denah meja.
+   Hasil: Odoo membuka **Discuss**. Pilih **Point of Sale** dari menu aplikasi (ikon kotak di kiri atas) untuk melihat kasir **Kasir Admin**. Tekan *New Session* untuk membuka sesi kas dan denah meja.
 
    ![Dashboard Point of Sale](docs/readme/step4_dashboard.png)
 
