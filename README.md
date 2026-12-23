@@ -1,4 +1,8 @@
-# IF3141-Implementasi-K01-G02
+# Billiard Hall Management on Odoo
+
+An Odoo 17 Community module that runs a billiard hall and cafe: per-minute table sessions, food orders, kitchen tickets, stock, memberships and cash per shift.
+
+<p align="center"><img src="docs/preview.gif" alt="Odoo point of sale: starting a table session, ordering food, then closing another table with a per-minute rate breakdown, payment and receipt" width="860"></p>
 
 **Sistem Informasi Operasional Terintegrasi berbasis Odoo Community** untuk **Unlimited Billiard & Cafe**.
 IF3141 Sistem Informasi · Kelas K01 · Kelompok G02.
@@ -41,8 +45,8 @@ Prasyarat: Docker Desktop (sudah berjalan) dan Git.
 
 1. Clone repo, lalu buat `.env` dan ubah `POSTGRES_PASSWORD` di dalamnya:
    ```bash
-   git clone https://github.com/samuelsondhrm/IF3141-Implementasi-K01-G02.git
-   cd IF3141-Implementasi-K01-G02
+   git clone https://github.com/samuelsondhrm/billiard-odoo.git
+   cd billiard-odoo
    cp .env.example .env        # Windows: copy .env.example .env
    ```
    Hasil: folder repo terbentuk dan `.env` berisi kredensial database.
